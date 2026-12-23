@@ -1,0 +1,11 @@
+{
+ "active":"mono",
+ "palettes":{
+  "mono":["#090909","#303030","#aaaaaa","#fafafa"],
+  "gold":["#100e0a","#473823","#cea968","#fff1ce"],
+  "violet":["#0d0916","#392957","#b28aff","#f4edff"],
+  "ice":["#071117","#173846","#65dcef","#eefbff"]
+ },
+ "priority":["Kitstamp","nodeframe"],
+ "stack":["Java","Python","React","Node.js","FastAPI","Supabase","Git"]
+}
