@@ -10,7 +10,7 @@
 
 
 
-<img src="assets/stats.svg" width="100%" alt="9 PUBLIC REPOS, 9 STARS, 24 CONTRIBUTIONS, 8 ACTIVE DAYS">
+<img src="assets/stats.svg" width="100%" alt="9 PUBLIC REPOS, 10 STARS, 25 CONTRIBUTIONS, 8 ACTIVE DAYS">
 
 <img src="assets/city.svg" width="100%" alt="3D contribution city">
 
